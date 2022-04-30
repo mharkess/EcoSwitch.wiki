@@ -29,12 +29,15 @@ EcoSwitch is an automated, energy-saving system for brownstone fan coil units (F
 ### Hardware
 
 #### Circuit
-<p align="justify">All relevant details about the connection of the circuit and its components is described in the <a href="https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Circuit">circuit README</a>. It lists all the electronics specifications and steps to construct the circuit from scratch. Also, the reasons for selecting the electronics are listed there.</p>
+<p align="justify">
+All relevant details about the connection of the circuit and its components is described in the <a href="https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Circuit"> circuit README </a>. It lists all the electronics specifications and steps to construct the circuit from scratch. Also, the reasons for selecting the electronics are listed there.
+</p>
 
 <p align="justify">The next steps for the circuit are:</p>
 - Add a LCD screen to display the temperature reading of the sensor
 
 <p align="justify">
+
   
 #### Attachment
 <p align="justify">All relevant details about the attachment is mentioned in the <a href="https://github.com/mharkess/EcoSwitch/blob/main/EcoSwitch_attachmen/README_Hardware_Attachment.md">attachment README</a>. All the designing concepts 3D models are listed there.</p>
@@ -43,8 +46,9 @@ EcoSwitch is an automated, energy-saving system for brownstone fan coil units (F
 
 #### Installation and casing
 <p align="justify">
-  All relevant description for the device casing and installation is described in the <a href="https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Installation%20and%20Casing>installation README</a>. It contains 3D models for the casing and instructions for installation.
+  All relevant description for the device casing and installation is described in the <a href="https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Installation%20and%20Casing">installation README</a>. It contains 3D models for the casing and instructions for installation.
 </p>
+
 
 ### Software
 
