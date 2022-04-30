@@ -40,7 +40,7 @@ All relevant details about the connection of the circuit and its components is d
 
   
 #### Attachment
-<p align="justify">All relevant details about the attachment is mentioned in the <a href="https://github.com/mharkess/EcoSwitch/blob/main/EcoSwitch_attachmen/README_Hardware_Attachment.md">attachment README</a>. All the designing concepts 3D models are listed there.</p>
+<p align="justify">All relevant details about the attachment is mentioned in the <a href="https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Attachment">attachment README</a>. All the designing concepts 3D models are listed there.</p>
 
 <p align="justify">It is important to note that inserting a thin rubber strip in between the dial and the attachment allows the attachment to fit tighter on the switch.</p>
 
@@ -113,17 +113,18 @@ Next steps for the website:
 
 ## Software Reports
 
-- [Database and Server](https://github.com/mharkess/EcoSwitch/blob/main/EcoSwitch_Database/README_Software_Backend.md)
-- [Mobile Application](https://github.com/mharkess/EcoSwitch/blob/main/EcoSwitchApp/README_Software_MobileApp.md)
-- [Website](https://github.com/mharkess/EcoSwitch/blob/main/EcoSwitch%20Website/README_Software_Website.md)
+- [Database and Server](https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Backend)
+- [EcoSwitch Device](https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Device%20Software)
+- [Mobile Application](https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Mobile%20Application)
+- [Website](https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Administrator%20Website)
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
 ## Hardware Report
 
-- [Circuit](https://github.com/mharkess/EcoSwitch/blob/main/EcoSwitch_Circuit/Circuit_Diagram.md)
-- [Attachment](https://github.com/mharkess/EcoSwitch/blob/main/EcoSwitch_attachmen/README_Hardware_Attachment.md)
-- [Installation and Casing](https://github.com/mharkess/EcoSwitch/blob/main/EcoSwitch_Casing_and_install/README_Hardware_Installation.md)
+- [Circuit](https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Circuit)
+- [Attachment](https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Attachment)
+- [Installation and Casing](https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Installation%20and%20Casing)
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
