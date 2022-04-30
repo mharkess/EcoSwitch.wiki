@@ -29,7 +29,7 @@ EcoSwitch is an automated, energy-saving system for brownstone fan coil units (F
 ### Hardware
 
 #### Circuit
-<p align="justify">All relevant details about the connection of the circuit and its components is described in the <a href="https://github.com/mharkess/EcoSwitch/blob/main/EcoSwitch_Circuit/Circuit_Diagram.md">circuit README</a>. It lists all the electronics specifications and steps to construct the circuit from scratch. Also, the reasons for selecting the electronics are listed there.</p>
+<p align="justify">All relevant details about the connection of the circuit and its components is described in the <a href="https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Circuit">circuit README</a>. It lists all the electronics specifications and steps to construct the circuit from scratch. Also, the reasons for selecting the electronics are listed there.</p>
 
 <p align="justify">The next steps for the circuit are:</p>
 - Add a LCD screen to display the temperature reading of the sensor
@@ -37,20 +37,20 @@ EcoSwitch is an automated, energy-saving system for brownstone fan coil units (F
 <p align="justify">
   
 #### Attachment
-<p align="justify">All relevant details about the attachment is mentioned in the <a href="https://github.com/mharkess/EcoSwitch/blob/main/EcoSwitch_attachmen/README_Hardware_Attachment.md">attachment README</a>. All the desinging concepts 3D models are listed there.</p>
+<p align="justify">All relevant details about the attachment is mentioned in the <a href="https://github.com/mharkess/EcoSwitch/blob/main/EcoSwitch_attachmen/README_Hardware_Attachment.md">attachment README</a>. All the designing concepts 3D models are listed there.</p>
 
 <p align="justify">It is important to note that inserting a thin rubber strip in between the dial and the attachment allows the attachment to fit tighter on the switch.</p>
 
 #### Installation and casing
 <p align="justify">
-  All relevant description for the device casing and installation is described in the <a href="https://github.com/mharkess/EcoSwitch/blob/main/EcoSwitch_Casing_and_install/README_Hardware_Installation.md">installation README</a>. It contains 3D models for the casing and instructions for installation.
+  All relevant description for the device casing and installation is described in the <a href="https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Installation%20and%20Casing>installation README</a>. It contains 3D models for the casing and instructions for installation.
 </p>
 
 ### Software
 
 #### Database and Server
 <p align="justify">
-  All relevant details about the EC2 server and MySQL database is described in the <a href="https://github.com/mharkess/EcoSwitchAppTest/wiki/Server%20and%20Database">backend README</a>. Everything that is needed to create instances in AWS and populate those instances with the necessary files is documented there. 
+  All relevant details about the EC2 server and MySQL database is described in the <a href="https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Backend">backend README</a>. Everything that is needed to create instances in AWS and populate those instances with the necessary files is documented there. 
 </p>
 
 The next steps for the server and the database are:
@@ -59,13 +59,13 @@ The next steps for the server and the database are:
   - Make SQL queries from the API to the database more secure (ex. checking the query before submitting to the database)
 
  <p align="justify">
-  As a note, some of the PHP API calls have trouble working, even when they are set up correctly. This happens namely to tha API calls that take in arguments from the packet body and are adding/subracting rows in the database. The only work around that seemed to resolve it was to redirect the call through a API service (like AWS API Gateway), so that the request first goes to the API service, then the server (the response goes from the server to the API service).
+  As a note, some of the PHP API calls have trouble working, even when they are set up correctly. This happens namely to that API calls that take in arguments from the packet body and are adding/subtracting rows in the database. The only work around that seemed to resolve it was to redirect the call through a API service (like AWS API Gateway), so that the request first goes to the API service, then the server (the response goes from the server to the API service).
  </p>
  
   #### EcoSwitch Device
 <p align="justify">
   All relevant details about the EcoSwitch Device are described in the 
-  <a href="https://github.com/mharkess/EcoSwitch/blob/main/ESP32%20Code/README_Software_ESP32.md">ESP32 README</a>. 
+  <a href="https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Device%20Software">ESP32 README</a>. 
   Everything needed to upload the project and run it is documented in there. 
 </p>
 
@@ -74,19 +74,19 @@ The next steps for the EcoSwitch Device are:
   - Add extra items to Administration page (Like locking device locally)
 
  <p align="justify">
-  As a note, if the device is unable to connect to the network when it first boots, the device will reset itself on every attempt. If internet connection is lost during normal operation, then the device will continue operating normally with the exception of uploading sensor data to the database and retrieving the user's target temperature from the databae.
+  As a note, if the device is unable to connect to the network when it first boots, the device will reset itself on every attempt. If internet connection is lost during normal operation, then the device will continue operating normally with the exception of uploading sensor data to the database and retrieving the user's target temperature from the database.
  </p>
 
 #### Mobile Application
 <p align="justify">
   To begin development, please follow the instructions outlined in the 
-  <a href="https://github.com/mharkess/EcoSwitch/blob/main/EcoSwitchApp/README_Software_MobileApp.md#development-and-build-information">mobile application README</a>. 
+  <a href="https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Mobile%20Application">mobile application README</a>. 
   Everything needed to initially build the project and run it is documented there. Note that some of the tools used for development were not the latest version (i.e. Expo) and updating to the latest version may cause problems with running the application.
 </p>
 
 #### Website
 <p align="justify">
-  All relevant details on the website's current status can be found in its corresponding <a href="https://github.com/mharkess/EcoSwitch/blob/main/EcoSwitch%20Website/README_Software_Website.md">website README</a>.
+  All relevant details on the website's current status can be found in its corresponding <a href="https://github.com/mharkess/EcoSwitch/wiki/EcoSwitch%20Administrator%20Website">website README</a>.
 </p>
 
 Next steps for the website:
